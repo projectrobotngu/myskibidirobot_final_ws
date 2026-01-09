@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="my_robot_description">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.0111819199856758 -1.38796190845989E-07 0.0427833501493547"
+        rpy="0 0 0" />
+      <mass
+        value="2.3802892594472" />
+      <inertia
+        ixx="0.00321204177157107"
+        ixy="-2.02079602460786E-08"
+        ixz="4.25945331288395E-15"
+        iyy="0.00311474092294396"
+        iyz="-4.45912978809068E-15"
+        izz="0.00614948645699039" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://my_robot_description/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.2 0.2 0.2 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://my_robot_description/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="right">
+    <inertial>
+      <origin
+        xyz="-3.25395390493588E-09 -9.11064668152051E-09 0.00977140606005843"
+        rpy="0 0 0" />
+      <mass
+        value="0.0595847118284905" />
+      <inertia
+        ixx="2.11590174765702E-05"
+        ixy="1.90148517290225E-12"
+        ixz="2.07039564106676E-12"
+        iyy="2.11590221213466E-05"
+        iyz="5.79683722170752E-12"
+        izz="3.19779972490885E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://my_robot_description/meshes/right.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.686274509803922 0.607843137254902 0.529411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://my_robot_description/meshes/right.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_joint"
+    type="continuous">
+    <origin
+      xyz="0.0297493718553309 0.088 -0.0400000000000001"
+      rpy="1.5707963267949 0 -3.14159265358979" />
+    <parent
+      link="base_link" />
+    <child
+      link="right" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      effort="10"
+      velocity="10" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+  <link
+    name="left">
+    <inertial>
+      <origin
+        xyz="6.40611591551377E-11 -9.67408883556509E-09 0.00977140606005847"
+        rpy="0 0 0" />
+      <mass
+        value="0.0595847118284905" />
+      <inertia
+        ixx="2.11590167976999E-05"
+        ixy="-3.97499885452883E-14"
+        ixz="-4.07602198275026E-14"
+        iyy="2.11590228002169E-05"
+        iyz="6.15533902321636E-12"
+        izz="3.19779972490885E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://my_robot_description/meshes/left.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.686274509803922 0.607843137254902 0.529411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://my_robot_description/meshes/left.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_joint"
+    type="continuous">
+    <origin
+      xyz="0.029749371855331 -0.088 -0.04"
+      rpy="1.5707963267949 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="left" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      effort="10"
+      velocity="10" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+  <link
+    name="caster">
+    <inertial>
+      <origin
+        xyz="-0.000333041180161265 -0.00467233464183667 -0.00686639151390856"
+        rpy="0 0 0" />
+      <mass
+        value="0.00733197513996213" />
+      <inertia
+        ixx="6.95051503734912E-07"
+        ixy="-2.69369286240254E-08"
+        ixz="-1.29074376250823E-08"
+        iyy="3.19037919809187E-07"
+        iyz="-1.81092023862047E-07"
+        izz="4.78737826337297E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://my_robot_description/meshes/caster.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://my_robot_description/meshes/caster.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="caster_joint"
+    type="continuous">
+    <origin
+      xyz="-0.0580836252254419 0 -0.0290499999999995"
+      rpy="0 0 -1.5707963267949" />
+    <parent
+      link="base_link" />
+    <child
+      link="caster" />
+    <axis
+      xyz="0 0 -1" />
+  </joint>
+  <link
+    name="casterwheel">
+    <inertial>
+      <origin
+        xyz="0 -6.93889390390723E-18 9.54097911787244E-18"
+        rpy="0 0 0" />
+      <mass
+        value="0.00763952625298822" />
+      <inertia
+        ixx="5.64114971469284E-07"
+        ixy="-3.76720021087112E-21"
+        ixz="3.30872245021211E-23"
+        iyy="5.64114971469279E-07"
+        iyz="-3.29766402665877E-24"
+        izz="9.56823513694797E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://my_robot_description/meshes/casterwheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://my_robot_description/meshes/casterwheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="casterwheel_joint"
+    type="continuous">
+    <origin
+      xyz="-0.00113155457453999 -0.0158758879156967 -0.021"
+      rpy="1.5707963267949 0 1.49964161398192" />
+    <parent
+      link="caster" />
+    <child
+      link="casterwheel" />
+    <axis
+      xyz="0 0 -1" />
+  </joint>
+  <link
+    name="laser">
+    <inertial>
+      <origin
+        xyz="0.00676539651860993 -0.000154240641841429 -0.0224318722671597"
+        rpy="0 0 0" />
+      <mass
+        value="0.170611427739835" />
+      <inertia
+        ixx="7.88374997475419E-05"
+        ixy="3.05458693144837E-07"
+        ixz="2.02830565806823E-05"
+        iyy="0.000123164458723139"
+        iyz="-5.83190552640688E-07"
+        izz="0.000140788717983508" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://my_robot_description/meshes/laser.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.698039215686274 0.698039215686274 0.698039215686274 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://my_robot_description/meshes/laser.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="laser_joint"
+    type="fixed">
+    <origin
+      xyz="-0.0456210193942703 0.000322842062088828 0.2317"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="laser" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+</robot>
+
+
