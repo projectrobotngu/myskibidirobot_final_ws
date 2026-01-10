@@ -1,39 +1,33 @@
 Panels:
   - Class: rviz_common/Displays
     Name: Displays
-  - Class: rviz_common/Views
-    Name: Views
+
 Visualization Manager:
   Global Options:
     Background Color: 48; 48; 48
-    Fixed Frame: base_footprint
+    Fixed Frame: base_link  # QUAN TRỌNG: base_link, KHÔNG phải base_footprint
     Frame Rate: 30
+  
   Displays:
+    # 1. Robot Model
     - Class: rviz_default_plugins/RobotModel
       Name: RobotModel
       Enabled: true
       Robot Description: robot_description
-      TF Prefix: ""
-      Visual Enabled: true
-      Update Interval: 0
     
+    # 2. Laser Scan
     - Class: rviz_default_plugins/LaserScan
       Name: LaserScan
       Enabled: true
       Topic: /scan
-      Size (m): 0.1
-      Color Transformer: Intensity
-      Style: Points
-      Alpha: 0.8
-      Decay Time: 0
-      Queue Size: 10
-      
-    - Class: rviz_default_plugins/TF
-      Name: TF
+      Size (m): 0.05
+    
+    # 3. Grid (để tham chiếu)
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
       Enabled: true
-      Marker Scale: 0.3
-      Update Interval: 0
-      
+      Cell Size: 0.5
+  
   Views:
     Current:
       Class: rviz_default_plugins/Orbit
